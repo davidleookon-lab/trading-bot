@@ -77,5 +77,28 @@
    "score": 3.9700261013146956
   },
   "adopted": false
+ },
+ {
+  "at": "2026-11-29T01:11:40Z",
+  "current": {
+   "rsi_lo": 35,
+   "sl_atr": 1.0,
+   "rr": 3.0,
+   "adx_min": 20,
+   "coins": [
+    "ETH",
+    "SOL",
+    "BNB",
+    "DOGE"
+   ]
+  },
+  "current_test": {
+   "r": 18.985356109484215,
+   "n": 15,
+   "score": 3.681890892851462
+  },
+  "candidate": null,
+  "candidate_test": null,
+  "adopted": false
  }
 ]
