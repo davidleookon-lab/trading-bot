@@ -100,5 +100,28 @@
   "candidate": null,
   "candidate_test": null,
   "adopted": false
+ },
+ {
+  "at": "2026-12-06T01:36:57Z",
+  "current": {
+   "rsi_lo": 35,
+   "sl_atr": 1.0,
+   "rr": 3.0,
+   "adx_min": 20,
+   "coins": [
+    "ETH",
+    "SOL",
+    "BNB",
+    "DOGE"
+   ]
+  },
+  "current_test": {
+   "r": 18.985356109484215,
+   "n": 15,
+   "score": 3.681890892851462
+  },
+  "candidate": null,
+  "candidate_test": null,
+  "adopted": false
  }
 ]
