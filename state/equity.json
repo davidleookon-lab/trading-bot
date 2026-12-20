@@ -1230,5 +1230,13 @@
   "unrealized": 0.0,
   "open_positions": 2,
   "note": "ETH: Short eröffnet @ 1543.99, Stop 1582.45, Ziel 1428.60; SOL: Short eröffnet @ 59.88, Stop 61.22, Ziel 55.85"
+ },
+ {
+  "at": "2026-12-20T04:44:04Z",
+  "equity": 100138.49,
+  "realized": 0,
+  "unrealized": 258.49,
+  "open_positions": 2,
+  "note": "kein neues Signal"
  }
 ]
