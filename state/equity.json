@@ -1254,5 +1254,13 @@
   "unrealized": 0.0,
   "open_positions": 1,
   "note": "ETH: Short geschlossen, -1616 $ (-1.08 R); SOL: Short geschlossen, -1467 $ (-1.09 R); DOGE: Short eröffnet @ 0.05, Stop 0.05, Ziel 0.05"
+ },
+ {
+  "at": "2026-12-20T23:21:14Z",
+  "equity": 96444.56,
+  "realized": -3083.18,
+  "unrealized": -412.53,
+  "open_positions": 1,
+  "note": "kein neues Signal"
  }
 ]
