@@ -4,5 +4,33 @@
   "kind": "Konto",
   "at": "2026-10-23T13:36:45Z",
   "note": "Simuliertes Konto Claude Bot (Python) mit 100.000 $ eröffnet"
+ },
+ {
+  "id": "1",
+  "kind": "Trade",
+  "coin": "ETH",
+  "side": "Short",
+  "entry": 1543.99,
+  "exit": 1582.454112843325,
+  "qty": 38.86035531318208,
+  "opened_at": "2026-12-19T20:00:00Z",
+  "closed_at": "2026-12-20T16:00:00Z",
+  "pnl": -1616.2238209898371,
+  "r": -1.081282106403392,
+  "strategy": "TrendRSI v4 (auto)"
+ },
+ {
+  "id": "2",
+  "kind": "Trade",
+  "coin": "SOL",
+  "side": "Short",
+  "entry": 59.88,
+  "exit": 61.2229219548983,
+  "qty": 1002.004008016032,
+  "opened_at": "2026-12-19T20:00:00Z",
+  "closed_at": "2026-12-20T16:00:00Z",
+  "pnl": -1466.9587944420766,
+  "r": -1.0901786745783506,
+  "strategy": "TrendRSI v4 (auto)"
  }
 ]
