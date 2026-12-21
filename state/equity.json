@@ -1262,5 +1262,13 @@
   "unrealized": -412.53,
   "open_positions": 1,
   "note": "kein neues Signal"
+ },
+ {
+  "at": "2026-12-21T05:15:33Z",
+  "equity": 98179.63,
+  "realized": -3083.18,
+  "unrealized": 1322.53,
+  "open_positions": 1,
+  "note": "kein neues Signal"
  }
 ]
