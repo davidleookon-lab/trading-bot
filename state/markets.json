@@ -2,7 +2,7 @@
  {
   "coin": "ETH",
   "symbol": "BINANCE:ETHUSDT",
-  "price": 1481.84,
+  "price": 1487.46,
   "signal": "Kein Signal",
   "position": "Flat",
   "qty": null,
@@ -10,12 +10,12 @@
   "stop": null,
   "target": null,
   "unrealized": 0,
-  "checked_at": "2026-12-21T17:49:24Z"
+  "checked_at": "2026-12-22T02:03:16Z"
  },
  {
   "coin": "SOL",
   "symbol": "BINANCE:SOLUSDT",
-  "price": 57.78,
+  "price": 58.03,
   "signal": "Kein Signal",
   "position": "Flat",
   "qty": null,
@@ -23,12 +23,12 @@
   "stop": null,
   "target": null,
   "unrealized": 0,
-  "checked_at": "2026-12-21T17:49:24Z"
+  "checked_at": "2026-12-22T02:03:16Z"
  },
  {
   "coin": "BNB",
   "symbol": "BINANCE:BNBUSDT",
-  "price": 440.5,
+  "price": 441.4,
   "signal": "Kein Signal",
   "position": "Flat",
   "qty": null,
@@ -36,19 +36,19 @@
   "stop": null,
   "target": null,
   "unrealized": 0,
-  "checked_at": "2026-12-21T17:49:24Z"
+  "checked_at": "2026-12-22T02:03:16Z"
  },
  {
   "coin": "DOGE",
   "symbol": "BINANCE:DOGEUSDT",
-  "price": 0.04781,
+  "price": 0.04777,
   "signal": "Kein Signal",
   "position": "Short",
   "qty": 1213330.3486616288,
   "entry": 0.04922,
   "stop": 0.05038596799429255,
   "target": 0.04572209601712235,
-  "unrealized": 1710.7957916128985,
-  "checked_at": "2026-12-21T17:49:24Z"
+  "unrealized": 1759.3290055593616,
+  "checked_at": "2026-12-22T02:03:16Z"
  }
 ]
